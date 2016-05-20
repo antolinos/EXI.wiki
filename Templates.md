@@ -8,3 +8,20 @@ It defines several types that exi will use to display the items accordingly. A t
 ## Types
 
 ### Images
+
+```
+{
+
+   "type": "images",
+   "items": [
+      {
+         "suffix": "png",
+         "title": "Results",
+         "type": "image",
+         "value": "iVBORw0KGgoAAAANSUhEU....",
+         "xsize": 512,
+         "ysize": 156.3077
+      }
+   ]
+}
+```
