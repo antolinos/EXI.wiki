@@ -1,7 +1,7 @@
 # Templates on EXI
 
-In order to make data accessible from ISPyB to EXI and/or other clients a json file is used to describe the data that should be displayed.
-This data may be a summary page, a report or a output from an analysis tool.
+In order to make data accessible from ISPyB to EXI and/or other clients a _JSON file_ is used to describe which data should be displayed. **_JSON file_ doesn't describe how data will be displayed**.
+The content of the _JSON file _could be a summary page, a report or a output from an analysis tool.
 
 It defines several types that exi will use to display the items accordingly. A type may contain one or more properties.
 
