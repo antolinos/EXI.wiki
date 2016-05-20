@@ -9,6 +9,9 @@ It defines several types that exi will use to display the items accordingly. A t
 
 ### Images
 
+Images are contained by using base64 encoding in the value attribute. xsize and ysize are the recommended sizes the image to be displayed.
+
+Example:
 ```
 {
 
