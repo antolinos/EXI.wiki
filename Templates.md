@@ -32,7 +32,6 @@ Example:
 
 ### Tables
 
-
 Example:
 ```
 {
@@ -41,5 +40,17 @@ Example:
    "title" : "All positions",
    "columns": ["column1","column2","column3","column4","column5"]
    "data": [ [1,2,3,4,5], ["5,4,3,2,1"]]
+}
+```
+
+### Info
+
+
+Example:
+```
+{
+
+   "type": "info",
+   "value" : "Signal 2: Labelit distl spotfinder total integrated intensity."
 }
 ```
