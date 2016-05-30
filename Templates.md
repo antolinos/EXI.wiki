@@ -28,3 +28,18 @@ Example:
    ]
 }
 ```
+
+
+### Tables
+
+
+Example:
+```
+{
+
+   "type": "table",
+   "title" : "All positions",
+   "columns": ["column1","column2","column3","column4","column5"]
+   "data": [ [1,2,3,4,5], ["5,4,3,2,1"]]
+}
+```
